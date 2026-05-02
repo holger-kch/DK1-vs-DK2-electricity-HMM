@@ -1,0 +1,45 @@
+# Byte-compiled / cached
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local Claude / AI tooling state
+.claude/
+
+# Run artefacts not meant for the repo
+*.log
+*.tmp
+.env
+.envrc
+
+# Large/derived data we don't want to commit later
+# (the two ~15 MB Elspotprices CSVs ARE committed — they are the dataset)
+*.parquet
+*.h5
+*.hdf5
+*.npz
